@@ -1,14 +1,18 @@
-n = "Ali"
-a = 410
-t = 500
-p = a / t * 100
-print(n, a, t, p)
+STUDENT_NAME = "Ali"
+OBTAINED_MARKS = 410
+TOTAL_MARKS = 500
 
-if p >= 80:
-    print("A")
-elif p >= 70:
-    print("B")
-elif p >= 60:
-    print("C")
+percentage = (OBTAINED_MARKS / TOTAL_MARKS) * 100
+
+print(STUDENT_NAME, OBTAINED_MARKS, TOTAL_MARKS, percentage)
+
+if percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
 else:
-    print("F")
+    grade = "F"
+
+print(grade)
